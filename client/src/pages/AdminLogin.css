@@ -1,0 +1,100 @@
+.admin-login-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+.login-orb-1 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(123,47,247,0.2) 0%, transparent 70%);
+  top: -100px; right: -100px;
+}
+.login-orb-2 {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(0,245,255,0.15) 0%, transparent 70%);
+  bottom: -50px; left: -50px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 440px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.login-header { text-align: center; margin-bottom: 2rem; }
+.lock-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+.login-title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+.login-subtitle {
+  color: var(--gray);
+  font-family: var(--font-text);
+  font-size: 0.85rem;
+}
+
+.login-form { display: flex; flex-direction: column; gap: 1.2rem; }
+
+.lg-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.lg-group label {
+  color: var(--gray);
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: var(--font-text);
+}
+.lg-group input {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  color: var(--white);
+  font-family: var(--font-text);
+  font-size: 0.95rem;
+  padding: 12px 16px;
+  border-radius: 8px;
+  outline: none;
+  transition: var(--transition);
+}
+.lg-group input:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 2px rgba(123,47,247,0.15);
+}
+.lg-group input::placeholder { color: rgba(136,146,176,0.5); }
+
+.login-error {
+  color: var(--pink);
+  font-family: var(--font-text);
+  font-size: 0.85rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(255,107,107,0.3);
+  border-radius: 6px;
+  background: rgba(255,107,107,0.08);
+}
+
+.login-btn { width: 100%; margin-top: 0.5rem; font-size: 0.85rem; padding: 14px; }
+
+.login-back { text-align: center; margin-top: 1.5rem; }
+.back-link {
+  color: var(--gray);
+  font-family: var(--font-text);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: var(--transition);
+}
+.back-link:hover { color: var(--cyan); }

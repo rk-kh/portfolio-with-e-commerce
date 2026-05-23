@@ -1,0 +1,78 @@
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.service-card { padding: 2rem; text-align: left; transition: var(--transition); }
+
+.service-icon-wrap {
+  width: 64px; height: 64px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.3rem;
+}
+.service-icon { font-size: 2rem; }
+
+.service-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;    /* ← bigger */
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.8rem;
+}
+
+.service-desc {
+  color: var(--gray);
+  font-family: var(--font-text);
+  font-size: 0.95rem;    /* ← bigger */
+  line-height: 1.75;
+  margin-bottom: 1.1rem;
+}
+
+.service-features {
+  list-style: none; padding: 0;
+  margin-bottom: 1.3rem;
+  display: flex; flex-direction: column; gap: 0.5rem;
+}
+.service-features li {
+  color: var(--white);
+  font-family: var(--font-text);
+  font-size: 0.92rem;   /* ← bigger */
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.check { font-size: 0.65rem; }
+
+.service-price {
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.price-label {
+  color: var(--gray);
+  font-size: 0.72rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: var(--font-text);
+}
+.price-val {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.services-note {
+  text-align: center;
+  color: var(--gray);
+  font-family: var(--font-text);
+  font-size: 0.9rem;
+  font-style: italic;
+  max-width: 620px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+@media (max-width: 576px) {
+  .services-grid { grid-template-columns: 1fr; }
+}

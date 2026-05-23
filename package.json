@@ -1,0 +1,17 @@
+{
+  "name": "rashid-portfolio",
+  "version": "1.0.0",
+  "description": "M. Rashid - Professional Portfolio & Electronics Store",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "cd server && node index.js",
+    "build": "cd client && npm install && npm run build && cd ../server && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
